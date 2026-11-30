@@ -15,15 +15,13 @@ class Cashier {
     public double getBill(int[] product, int[] amount) {
         num++;
         if(num%n == 0){
-            double discountAmount = (double)discount/100;
-            return billing(product, amount)*(1-discountAmount);
+            return billing(product, amount)*((double)(100-this.discount)/100);
         }
         return billing(product, amount);
     }
     public double billing(int[] product, int[] amount) {
         double subTotal = 0;
-        int size = product.length;
-        for(int i=0; i<size; i++){
+        for(int i=0; i<product.length; i++){
             subTotal += amount[i]*map.get(product[i]);
         }
         return subTotal;
