@@ -1,10 +1,12 @@
 class SeatManager {
-    Queue<Integer>queue = new PriorityQueue<>();
-    boolean[] seats = new boolean[100000];
-    int size = 0;
+    Queue<Integer>queue;
+    boolean[] seats;
+    int size;
 
     public SeatManager(int n) {
-        
+        queue = new PriorityQueue<>();
+        seats = new boolean[100000];
+        size = 0;
     }
     
     public int reserve() {
