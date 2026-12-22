@@ -6,7 +6,7 @@ class Solution {
             map[ch-'a']++;
         }
         Arrays.sort(map);
-        for(int i=25-k; i>=0 && map[i]>0; i--){
+        for(int i=0; i<26-k; i++){
             ans += map[i];
         }
         return ans;
