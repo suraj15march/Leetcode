@@ -18,6 +18,7 @@
 | [0258-add-digits](https://github.com/suraj15march/Leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/suraj15march/Leetcode/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/suraj15march/Leetcode/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/suraj15march/Leetcode/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/suraj15march/Leetcode/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/suraj15march/Leetcode/tree/master/0371-sum-of-two-integers) |
 | [0380-insert-delete-getrandom-o1](https://github.com/suraj15march/Leetcode/tree/master/0380-insert-delete-getrandom-o1) |
@@ -1252,4 +1253,8 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/suraj15march/Leetcode/tree/master/0169-majority-element) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/suraj15march/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
