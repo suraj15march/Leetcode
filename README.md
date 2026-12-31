@@ -1222,6 +1222,7 @@
 | [0547-number-of-provinces](https://github.com/suraj15march/Leetcode/tree/master/0547-number-of-provinces) |
 | [0797-all-paths-from-source-to-target](https://github.com/suraj15march/Leetcode/tree/master/0797-all-paths-from-source-to-target) |
 | [0841-keys-and-rooms](https://github.com/suraj15march/Leetcode/tree/master/0841-keys-and-rooms) |
+| [1791-find-center-of-star-graph](https://github.com/suraj15march/Leetcode/tree/master/1791-find-center-of-star-graph) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
