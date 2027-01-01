@@ -11,7 +11,20 @@ public class Solution extends VersionControl {
         return binarySearch(mid + 1, high);
     }
 
+    // public int firstBadVersion(int n) {
+    //     return binarySearch(1, n);
+    // }
+
     public int firstBadVersion(int n) {
-        return binarySearch(1, n);
+        int low = 1, high = n;
+        while (low < high) {
+            int mid = low + (high - low) / 2;
+            if (isBadVersion(mid)) {
+                high = mid;      // mid could be the first bad version
+            } else {
+                low = mid + 1;   // first bad version must be after mid
+            }
+        }
+        return low;
     }
 }
