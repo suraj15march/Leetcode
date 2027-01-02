@@ -14,6 +14,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/suraj15march/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0168-excel-sheet-column-title](https://github.com/suraj15march/Leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0202-happy-number](https://github.com/suraj15march/Leetcode/tree/master/0202-happy-number) |
+| [0204-count-primes](https://github.com/suraj15march/Leetcode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/suraj15march/Leetcode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/suraj15march/Leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/suraj15march/Leetcode/tree/master/0268-missing-number) |
@@ -262,6 +263,7 @@
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/suraj15march/Leetcode/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/suraj15march/Leetcode/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/suraj15march/Leetcode/tree/master/0200-number-of-islands) |
+| [0204-count-primes](https://github.com/suraj15march/Leetcode/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/suraj15march/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/suraj15march/Leetcode/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/suraj15march/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
@@ -1098,6 +1100,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/suraj15march/Leetcode/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/suraj15march/Leetcode/tree/master/0258-add-digits) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/suraj15march/Leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/suraj15march/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -1137,6 +1140,7 @@
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/suraj15march/Leetcode/tree/master/0204-count-primes) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/suraj15march/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/suraj15march/Leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/suraj15march/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -1284,4 +1288,16 @@
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/suraj15march/Leetcode/tree/master/0278-first-bad-version) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/suraj15march/Leetcode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/suraj15march/Leetcode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/suraj15march/Leetcode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
