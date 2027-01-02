@@ -4,7 +4,6 @@ class Solution {
         for(char ch: s.toCharArray()){
             if(ch <'0' || ch > '9') continue;
             int t = ch-'0';
-            System.out.println(t);
             if(t>first){
                 second = first;
                 first = t;
@@ -13,8 +12,6 @@ class Solution {
                 second = t;
             }
         }
-        System.out.println(first);
-        System.out.println(second);
         return second;
     }
 }
